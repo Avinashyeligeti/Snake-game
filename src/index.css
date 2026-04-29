@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer utilities {
+  .neon-text {
+    text-shadow: 0 0 5px theme('colors.pink.400'), 0 0 20px theme('colors.pink.600');
+  }
+  .neon-text-cyan {
+    text-shadow: 0 0 5px theme('colors.cyan.400'), 0 0 20px theme('colors.cyan.600');
+  }
+  .neon-box-cyan {
+    box-shadow: 0 0 10px theme('colors.cyan.500'), inset 0 0 10px theme('colors.cyan.900');
+  }
+}

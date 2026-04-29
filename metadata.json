@@ -1,0 +1,6 @@
+{
+  "name": "Neon Snake & Music Player",
+  "description": "Play a retro Snake game while listening to AI-generated synthwave tracks in this neon-infused dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
